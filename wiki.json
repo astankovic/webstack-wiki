@@ -1,0 +1,34 @@
+{
+  "org": "acme",
+  "repo": "webstack",
+  "source": "github",
+  "sourcePath": "https://github.com/acme/webstack",
+  "docType": "code",
+  "commitHash": "a3f8c1d",
+  "branch": "main",
+  "languages": [
+    {
+      "name": "TypeScript",
+      "percentage": 62,
+      "fileCount": 48
+    },
+    {
+      "name": "Python",
+      "percentage": 24,
+      "fileCount": 18
+    },
+    {
+      "name": "Go",
+      "percentage": 10,
+      "fileCount": 8
+    },
+    {
+      "name": "CSS",
+      "percentage": 4,
+      "fileCount": 3
+    }
+  ],
+  "fileCount": 77,
+  "createdAt": "1771648646326",
+  "updatedAt": "1771648646326"
+}
